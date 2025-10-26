@@ -1,0 +1,10 @@
+# Langchain
+langchain
+langchain-core
+langchain-openai
+langsmith
+langgraph
+# Others
+python-dotenv
+streamlit
+playwright
